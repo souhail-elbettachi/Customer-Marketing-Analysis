@@ -56,6 +56,7 @@ Le rapport complet est dans `report/`.
 - Le seuil de décision de 0,5 n'est pas réglé. L'abaisser augmenterait le rappel.
 - Deux groupes donnent la meilleure silhouette, mais une segmentation assez grossière.
 
-## Auteur
+## Auteurs
 
-Souhail El Bettachi, Master Big Data & Intelligence Artificielle, Université Ibn Tofail
+Ali Nouar et Souhail El Bettachi, Master Big Data & Intelligence Artificielle, Université Ibn Tofail.
+Encadrement : Pr. Sanae Baqqass.
