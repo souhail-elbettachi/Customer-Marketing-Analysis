@@ -1,3 +1,11 @@
 .ipynb_checkpoints/
 .venv/
 __pycache__/
+
+# Secrets et bases locales
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.sqlite3
